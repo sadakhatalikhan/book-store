@@ -16,3 +16,9 @@
 ## Http requests
 1. https://www.npmjs.com/package/axios
 2. run npm i axios
+
+## SafeAreaView
+npx expo install react-native-safe-area-context
+
+# Responsive UI
+npm install -save react-native-size-matters
